@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusiva Automecânica | Oficina Mecânica em Pouso Alegre - MG</title>
+    <meta name="description" content="A melhor oficina mecânica em Pouso Alegre. Especialista em injeção eletrônica, revisão premium, suspensão e diagnóstico avançado. Agende seu atendimento na Exclusiva Automecânica.">
+    <meta name="keywords" content="oficina mecânica Pouso Alegre, mecânico Pouso Alegre, conserto de carro Pouso Alegre, injeção eletrônica, revisão automotiva, oficina especializada, Exclusiva Automecânica">
+    <link rel="canonical" href="https://exclusivaautomecanica.com.br/">
+    
+    <!-- Open Graph / Facebook / Instagram -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Exclusiva Automecânica | Performance & Luxo em Pouso Alegre">
+    <meta property="og:description" content="Excelência em manutenção automotiva. Tecnologia de ponta e cuidado meticuloso para seu veículo em Pouso Alegre - MG.">
+    <meta property="og:image" content="logo.png">
+
+    <!-- JSON-LD Structured Data for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "Exclusiva Automecânica",
+      "image": "https://exclusivaautomecanica.com.br/logo.png",
+      "@id": "https://exclusivaautomecanica.com.br/",
+      "url": "https://exclusivaautomecanica.com.br/",
+      "telephone": "+5535998149998",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R. Maria Amélia de Carvalho, 340",
+        "addressLocality": "Pouso Alegre",
+        "addressRegion": "MG",
+        "postalCode": "37557-035",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -22.2263889,
+        "longitude": -45.9961111
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "12"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- Loader Cinematográfico -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <img src="logoAbertura.png" alt="Exclusiva Automecânica Logo" class="loader-logo-img">
+            <div class="loader-bar">
+                <div id="loaderProgress" class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas de Partículas (Background) -->
+    <canvas id="particles"></canvas>
+
+    <!-- Header Glassmorphism -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <img src="logo.png" alt="Exclusiva Automecânica Logo" class="header-logo-img">
+                <span class="brand-text">EXCLUSIVA AUTOMECÂNICA</span>
+            </a>
+            <nav id="nav" class="main-nav">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#galeria" class="nav-link">Galeria</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <div class="nav-indicator"></div>
+            </nav>
+            <button id="hamburger" class="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1920" alt="Carro Premium" class="hero-video">
+            <div class="container hero-content">
+                <h1 class="hero-title" data-reveal="left">Excelência em<br><span class="text-glow">Mecânica Automotiva</span></h1>
+                <p class="hero-sub" data-reveal="left" style="transition-delay: 0.2s;">Tecnologia de ponta para quem cuida do seu carro .</p>
+                <div class="hero-btns" data-reveal="up" style="transition-delay: 0.4s;">
+                    <button id="cta" class="btn primary">Solicitar Atendimento</button>
+                    <a href="#servicos" class="btn ghost">Ver Serviços</a>
+                </div>
+            </div>
+        </section>
+        
+
+        <!-- Serviços -->
+        <section id="servicos" class="container section-padding">
+            <h2 class="section-title" data-reveal>Serviços Mecânicos em Pouso Alegre</h2>
+            <div class="services-grid">
+                <!-- Card Exemplo (Repetir para os outros) -->
+                <div class="service-card" data-reveal="up">
+                    <div class="icon">⚙️</div>
+                    <h3>Diagnóstico Avançado</h3>
+                    <p>Scanner de última geração para análise completa de sistemas eletrônicos.</p>
+                    <button class="btn small primary">Saiba Mais</button>
+                </div>
+                <div class="service-card" data-reveal="up" style="transition-delay: 0.1s;">
+                    <div class="icon">🏎️</div>
+                    <h3>Performance</h3>
+                    <p>Ajuste de motores e suspensão para extrair o máximo de desempenho.</p>
+                    <button class="btn small primary">Saiba Mais</button>
+                </div>
+                <div class="service-card" data-reveal="up" style="transition-delay: 0.2s;">
+                    <div class="icon">💎</div>
+                    <h3>Revisão Premium</h3>
+                    <p>Cuidado meticuloso em cada detalhe do seu veículo de luxo.</p>
+                    <button class="btn small primary">Saiba Mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="gallery section-padding">
+            <div class="container">
+                <h2 class="section-title" data-reveal>Nossos Trabalhos</h2>
+                <div class="carousel">
+                    <div id="carTrack" class="car-track">
+                        <div class="car-slide">
+                            <img src="e1.jpg" alt="Fachada da Oficina Mecânica Exclusiva em Pouso Alegre">
+                            <figcaption>Precisão</figcaption>
+                        </div>
+                        <div class="car-slide">
+                            <img src="e6.jpg" alt="Serviço de manutenção de motor de alta performance">
+                            <figcaption>Tecnologia</figcaption>
+                        </div>
+                        <div class="car-slide">
+                            <img src="e5.jpg" alt="Retífica e montagem de motor automotivo">
+                            <figcaption>Performance</figcaption>
+                        </div>
+                        <div class="car-slide">
+                            <img src="e4.jpg" alt="Peças e componentes originais para revisão">
+                            <figcaption>Performance</figcaption>
+                        </div>
+                        
+                        
+                    </div>
+                    <button class="car-prev">❮</button>
+                    <button class="car-next">❯</button>
+                    <div id="carDots" class="car-dots"></div>
+                </div>
+
+                <!-- Galeria de Fotos Adicional -->
+                <div class="photo-gallery-grid" data-reveal="up">
+                    <div class="gallery-item"><img src="e3.jpg" alt="Manutenção de freios e suspensão Pouso Alegre"></div>
+                    <div class="gallery-item"><img src="e6.jpg" alt="Diagnóstico eletrônico computadorizado"></div>
+                    <div class="gallery-item"><img src="e5.jpg" alt="Limpeza de bicos e injeção eletrônica"></div>
+                    <div class="gallery-item"><img src="e4.jpg" alt="Troca de óleo e filtros premium"></div>
+                    <div class="gallery-item"><img src="e1.jpg" alt="Mecânico especializado trabalhando em motor"></div>
+                    <div class="gallery-item"><img src="e2.jpg" alt="Oficina Exclusiva Automecânica Pouso Alegre MG"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos (Reviews) -->
+        <section id="depoimentos" class="container section-padding">
+            <div class="reviews-header" data-reveal>
+                <h2 class="section-title">Experiência Exclusiva</h2>
+                <div class="rating-summary">
+                    <span class="rating-score">5.0</span>
+                    <div class="rating-stars">★★★★★</div>
+                    <span class="rating-count">12 avaliações no Google</span>
+                </div>
+                <address class="address-info">📍 R. Maria Amélia de Carvalho, 340 - Árvore Grande, Pouso Alegre - MG, 37557-035</address>
+            </div>
+
+            <div class="reviews-grid" data-reveal="up">
+                <div class="review-card">
+                    <div class="review-meta">
+                        <span class="reviewer">Wesley do Vale</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p>"Ótimo atendimento prestado. Profissional bem qualificado. Saí muito satisfeito com o serviço ❤️"</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-meta">
+                        <span class="reviewer">Maria Fernanda Miele</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p>"Atendimento impecável, preço justo, serviço de qualidade e confiança. Eficiente e rápido. ❤️"</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-meta">
+                        <span class="reviewer">Dienifer Saiuri</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p>"Super atendimento, variedades de peças, meu carro foi bem tratado, super indico ❤️"</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-meta">
+                        <span class="reviewer">Paulo Henrique</span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p>"Excelente profissional, preço justo e resolução rápida, recomendo ❤️"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre & Estatísticas -->
+        <section id="sobre" class="container section-padding">
+            <div class="about-inner">
+                <div class="about-text" data-reveal="left">
+                    <h2 class="section-title">Oficina Mecânica de Confiança</h2>
+                    <p>Referência em manutenção automotiva, oferecendo serviços especializados com transparência e profissionais de elite.</p>
+                    <div class="stats">
+                        <div class="stat" data-target="1500">
+                            <span class="num">0</span>
+                            <label>Clientes</label>
+                        </div>
+                        <div class="stat" data-target="15">
+                            <span class="num">0</span>
+                            <label>Anos</label>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Mapa -->
+        <section class="container section-padding">
+            <h2 class="section-title">Onde Estamos</h2>
+            <div class="map-wrap" data-reveal="up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14820.000000000000!2d-45.9961111!3d-22.2263889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDEzJzM1LjAiUyA0NcKwNTknNDYuMCJX!5e0!3m2!1spt-BR!2sbr!4v1716834567890!5m2!1spt-BR!2sbr" loading="lazy"></iframe>
+                <a href="https:https://maps.app.goo.gl/eJk1Zh7UFvXzUhhE7" target="_blank" class="map-link">Abrir no Google Maps</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- WhatsApp Floating & Modal -->
+    <button id="whatsappFloat" class="whatsapp-float">
+        <svg viewBox="0 0 448 512" width="28" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.2-3.2-5.6-.3-8.6 2.5-11.3 2.5-2.5 5.5-6.5 8.3-9.8 2.8-3.2 3.7-5.5 5.5-9.2 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+    </button>
+
+    <div id="waModal" class="modal">
+        <div class="modal-card">
+            <button class="modal-close">&times;</button>
+            <h3>Agendamento Rápido</h3>
+            <p>Preencha para verificar disponibilidade:</p>
+            <form id="waForm" class="contact-form">
+                <input type="text" name="w_name" placeholder="Seu Nome" required>
+                <div class="grid-2">
+                    <input type="text" name="w_vehicle" placeholder="Veículo" required>
+                    <input type="text" name="w_service" placeholder="Serviço">
+                </div>
+                <textarea name="w_message" placeholder="Mensagem opcional"></textarea>
+                <button type="submit" class="btn primary" style="width:100%">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="brand">EXCLUSIVA</div>
+            <div class="footer-links">
+                <a href="#">Privacidade</a>
+                <a href="#">Termos</a>
+            </div>
+            <p>&copy; <span id="year"></span> Exclusiva Automecânica. By <a href="https://mateustriunfo.netlify.app/" target="_blank" class="dev-link">Triunfo Tech</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
